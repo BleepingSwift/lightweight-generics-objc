@@ -1,0 +1,26 @@
+name: LightweightGenericsObjc
+options:
+  bundleIdPrefix: com.bleepingswift
+  deploymentTarget:
+    iOS: "26.0"
+  xcodeVersion: "26.2"
+  generateEmptyDirectories: true
+settings:
+  CLANG_ENABLE_MODULES: YES
+  CLANG_ENABLE_OBJC_ARC: YES
+  GCC_C_LANGUAGE_STANDARD: gnu11
+targets:
+  LightweightGenericsObjc:
+    type: application
+    platform: iOS
+    sources:
+      - path: LightweightGenericsObjc/Sources
+        excludes:
+          - "**/.DS_Store"
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.bleepingswift.lightweightgenericsobjc
+      GENERATE_INFOPLIST_FILE: true
+      INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents: true
+      INFOPLIST_KEY_UILaunchStoryboardName: ""
+      INFOPLIST_KEY_UIMainStoryboardFile: ""
+      INFOPLIST_KEY_UIStatusBarHidden: false
